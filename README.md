@@ -79,4 +79,4 @@ Ingresa exactamente los datos de tu Ficha RUC (que coinciden con la landing page
 - **Identificación fiscal (RUC):** `10731218825`
 - **Dirección:** `CAS. YUMBE, El Carmen de la Frontera, Huancabamba, Piura`
 - **Teléfono:** `+51 920 524 513`
-- **Correo Electrónico:** `moishuga2016@gmail.com`
+- **Correo Electrónico:** `moishuga3@gmail.com`
