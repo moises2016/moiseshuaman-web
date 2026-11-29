@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://moiseshuaman.com/sitemap.xml
+Sitemap: https://www.moiseshuaman.com/sitemap.xml
